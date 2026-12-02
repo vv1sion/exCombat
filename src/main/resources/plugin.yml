@@ -1,0 +1,25 @@
+name: exCombat
+version: '${version}'
+description: A lightweight combat log plugin with a safezone force field, backed by WorldGuard.
+
+main: github.io.vv1sion.exCombat.ExCombat
+api-version: '1.21'
+load: POSTWORLD
+folia-supported: true
+website: github.com/vv1sion
+
+authors: [ vv1sion ]
+
+softdepend: [ WorldGuard, PlaceholderAPI ]
+
+commands:
+  excombat:
+    description: Manage exCombat.
+
+permissions:
+  excombat.admin:
+    description: Allows reloading the configuration.
+    default: op
+  excombat.bypass:
+    description: Exempts a player from combat tagging.
+    default: false

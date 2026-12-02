@@ -1,0 +1,20 @@
+combat:
+  duration-seconds: 15
+  allowed-commands: [msg, tell, w, r]
+  disabled-worlds: []
+
+safezone:
+  worldguard: true
+  cuboids: {}
+
+proxy:
+  enabled: false
+
+force-field:
+  strength: 0.75
+  vertical: 0.5
+  particle-count: 25
+
+sounds:
+  repel: "minecraft:entity.evoker.cast_spell"
+  teleport-denied: "minecraft:block.respawn_anchor.deplete"

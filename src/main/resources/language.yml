@@ -1,0 +1,17 @@
+prefix: "&7[&cCombat&7] "
+
+bossbar:
+  title: "&c&lCombat &f<seconds>s"
+
+messages:
+  combat:
+    start: "<prefix>&cYou are in combat. Do not log out!"
+    end: "<prefix>&aYou are no longer in combat."
+    command-blocked: "<prefix>&cYou cannot use this command while in combat."
+    teleport-blocked: "<prefix>&cA magical barrier blocks your teleport."
+    mount-blocked: "<prefix>&cYou cannot mount while in combat."
+  command:
+    usage: "<prefix>&7Usage: &f/excombat reload"
+    reloaded: "<prefix>&aConfiguration and language reloaded."
+  errors:
+    no-permission: "<prefix>&cYou do not have permission."
